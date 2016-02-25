@@ -4,4 +4,4 @@ A Processing library for working with visual objects. It provides a unified API 
 
 ## Simple examples
 
-Simple example 1 (http://bl.ocks.org/arce/c26317ccd428b6672f34)
+Simple example 1: http://bl.ocks.org/arce/c26317ccd428b6672f34

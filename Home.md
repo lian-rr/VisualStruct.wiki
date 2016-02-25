@@ -5,3 +5,7 @@ A Processing library for working with visual objects. It provides a unified API 
 ## Simple examples
 
 [Simple example 1](http://bl.ocks.org/arce/c26317ccd428b6672f34)
+
+## Data Visualization examples
+
+[Rectangular Axis](http://bl.ocks.org/arce/e575beb521c98a4b469f)

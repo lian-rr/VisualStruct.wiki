@@ -8,6 +8,8 @@ A Processing library for working with visual objects. It provides a unified API 
 
 [Cascading method](http://bl.ocks.org/arce/2ede3f35401e3464ac54)
 
+[Drawing primitives](http://bl.ocks.org/arce/49627a22739190f8df64)
+
 ## Data Visualization examples
 
 [Rectangular Axis](http://bl.ocks.org/arce/e575beb521c98a4b469f)

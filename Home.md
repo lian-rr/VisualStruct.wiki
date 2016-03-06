@@ -14,6 +14,8 @@ A Processing library for working with visual objects. It provides a unified API 
 
 [Rectangular Axis](http://bl.ocks.org/arce/e575beb521c98a4b469f)
 
+[Circular Axis](http://bl.ocks.org/arce/bbcbe606add9a5526861)
+
 ## Geographic Visualization examples
 
 [Layer Map](http://bl.ocks.org/arce/2b77670d9bb73f142cc1)

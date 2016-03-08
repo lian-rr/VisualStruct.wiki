@@ -18,6 +18,8 @@ A Processing library for working with visual objects. It provides a unified API 
 
 [Legend] (http://bl.ocks.org/arce/d40137bb2122bc5cc03c)
 
+[Grouped Bar Chart] (http://bl.ocks.org/arce/2e4d08012af70d352ac2)
+
 ## Geographic Visualization examples
 
 [Layer Map](http://bl.ocks.org/arce/2b77670d9bb73f142cc1)

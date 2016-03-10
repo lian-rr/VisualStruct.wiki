@@ -22,7 +22,9 @@ A Processing library for working with visual objects. It provides a unified API 
 
 ## Geographic Visualization examples
 
-[Layer Map](http://bl.ocks.org/arce/2b77670d9bb73f142cc1)
+[Map Layer](http://bl.ocks.org/arce/2b77670d9bb73f142cc1)
+
+[Layer Labeled](http://bl.ocks.org/arce/dd6a898fe791c584ba80)
 
 ## User Interfaces
 

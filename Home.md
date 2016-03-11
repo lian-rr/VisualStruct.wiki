@@ -18,7 +18,13 @@ A Processing library for working with visual objects. It provides a unified API 
 
 [Legend] (http://bl.ocks.org/arce/d40137bb2122bc5cc03c)
 
+### Charts
+
 [Grouped Point Chart] (http://bl.ocks.org/arce/5a249f78d075afa75577)
+
+[Grouped Line Chart] (http://bl.ocks.org/arce/501d3f447eb291f42e7a)
+
+[Grouped Area Chart] (http://bl.ocks.org/arce/63d4c2537afc128b7535)
 
 [Grouped Bar Chart] (http://bl.ocks.org/arce/2e4d08012af70d352ac2)
 

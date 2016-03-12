@@ -12,13 +12,17 @@ A Processing library for working with visual objects. It provides a unified API 
 
 ## Data Visualization examples
 
-[Rectangular Axis](http://bl.ocks.org/arce/e575beb521c98a4b469f)
+### Axis
+
+[Rectangular Numeric Axis](http://bl.ocks.org/arce/e575beb521c98a4b469f)
+
+[Rectangular Category Axis](http://bl.ocks.org/arce/f1b7b4d8b62ba0b3eb40)
 
 [Circular Axis](http://bl.ocks.org/arce/bbcbe606add9a5526861)
 
 [Legend] (http://bl.ocks.org/arce/d40137bb2122bc5cc03c)
 
-### Charts
+### Rectangular charts
 
 [Grouped Point Chart] (http://bl.ocks.org/arce/5a249f78d075afa75577)
 

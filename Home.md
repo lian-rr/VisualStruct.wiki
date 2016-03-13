@@ -10,29 +10,10 @@ A Processing library for working with visual objects. It provides a unified API 
 
 [Drawing primitives](http://bl.ocks.org/arce/49627a22739190f8df64)
 
-## Data Visualization examples
+## Data Visualization
 
-### Axis
-
-[Rectangular Numeric Axis](http://bl.ocks.org/arce/e575beb521c98a4b469f)
-
-[Rectangular Category Axis](http://bl.ocks.org/arce/f1b7b4d8b62ba0b3eb40)
-
-[Circular Numeric Axis](http://bl.ocks.org/arce/a4771b1c9bcad1ebf031)
-
-[Circular Category Axis](http://bl.ocks.org/arce/bbcbe606add9a5526861)
-
-[Legend] (http://bl.ocks.org/arce/d40137bb2122bc5cc03c)
-
-### Rectangular charts
-
-[Grouped Point Chart] (http://bl.ocks.org/arce/5a249f78d075afa75577)
-
-[Grouped Line Chart] (http://bl.ocks.org/arce/501d3f447eb291f42e7a)
-
-[Grouped Area Chart] (http://bl.ocks.org/arce/63d4c2537afc128b7535)
-
-[Grouped Bar Chart] (http://bl.ocks.org/arce/2e4d08012af70d352ac2)
+[Data Visualization Library] (
+https://github.com/arce/DataVisualiza/wiki)
 
 ## Geographic Visualization examples
 

@@ -18,7 +18,9 @@ A Processing library for working with visual objects. It provides a unified API 
 
 [Rectangular Category Axis](http://bl.ocks.org/arce/f1b7b4d8b62ba0b3eb40)
 
-[Circular Axis](http://bl.ocks.org/arce/bbcbe606add9a5526861)
+[Circular Numeric Axis](http://bl.ocks.org/arce/a4771b1c9bcad1ebf031)
+
+[Circular Category Axis](http://bl.ocks.org/arce/bbcbe606add9a5526861)
 
 [Legend] (http://bl.ocks.org/arce/d40137bb2122bc5cc03c)
 

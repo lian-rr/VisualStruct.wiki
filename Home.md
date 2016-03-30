@@ -24,3 +24,4 @@ https://github.com/arce/DataVisualiza/wiki)
 ## User Interfaces
 
 [Form] (http://bl.ocks.org/arce/387cd883574530c4b715)
+[Calculator] (http://bl.ocks.org/lian-rr/7bea9d728612ad71ec10cdd6b35e5145)
